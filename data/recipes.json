@@ -1,0 +1,2020 @@
+{
+  "recipes": [
+    {
+      "id": "recipe_meadow_cress_vial_unf",
+      "output": {
+        "itemId": "meadow_cress_vial_unf",
+        "qty": 1
+      },
+      "xp": 1,
+      "level": 1,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "vial_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "meadow_cress",
+          "qty": 1
+        }
+      ],
+      "name": "Meadow Cress Vial (unf)"
+    },
+    {
+      "id": "recipe_meadow_cress_flask_unf",
+      "output": {
+        "itemId": "meadow_cress_flask_unf",
+        "qty": 1
+      },
+      "xp": 2,
+      "level": 4,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "flask_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "meadow_cress",
+          "qty": 2
+        }
+      ],
+      "name": "Meadow Cress Flask (unf)"
+    },
+    {
+      "id": "recipe_meadow_cress_bottle_unf",
+      "output": {
+        "itemId": "meadow_cress_bottle_unf",
+        "qty": 1
+      },
+      "xp": 2,
+      "level": 7,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bottle_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "meadow_cress",
+          "qty": 3
+        }
+      ],
+      "name": "Meadow Cress Bottle (unf)"
+    },
+    {
+      "id": "recipe_meadow_cress_decanter_unf",
+      "output": {
+        "itemId": "meadow_cress_decanter_unf",
+        "qty": 1
+      },
+      "xp": 3,
+      "level": 10,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "decanter_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "meadow_cress",
+          "qty": 4
+        }
+      ],
+      "name": "Meadow Cress Decanter (unf)"
+    },
+    {
+      "id": "recipe_sunsnap_vial_unf",
+      "output": {
+        "itemId": "sunsnap_vial_unf",
+        "qty": 1
+      },
+      "xp": 2,
+      "level": 11,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "vial_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "sunsnap",
+          "qty": 1
+        }
+      ],
+      "name": "Sunsnap Vial (unf)"
+    },
+    {
+      "id": "recipe_sunsnap_flask_unf",
+      "output": {
+        "itemId": "sunsnap_flask_unf",
+        "qty": 1
+      },
+      "xp": 3,
+      "level": 14,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "flask_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "sunsnap",
+          "qty": 2
+        }
+      ],
+      "name": "Sunsnap Flask (unf)"
+    },
+    {
+      "id": "recipe_sunsnap_bottle_unf",
+      "output": {
+        "itemId": "sunsnap_bottle_unf",
+        "qty": 1
+      },
+      "xp": 4,
+      "level": 17,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bottle_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "sunsnap",
+          "qty": 3
+        }
+      ],
+      "name": "Sunsnap Bottle (unf)"
+    },
+    {
+      "id": "recipe_sunsnap_decanter_unf",
+      "output": {
+        "itemId": "sunsnap_decanter_unf",
+        "qty": 1
+      },
+      "xp": 5,
+      "level": 20,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "decanter_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "sunsnap",
+          "qty": 4
+        }
+      ],
+      "name": "Sunsnap Decanter (unf)"
+    },
+    {
+      "id": "recipe_emerald_glory_vial_unf",
+      "output": {
+        "itemId": "emerald_glory_vial_unf",
+        "qty": 1
+      },
+      "xp": 2,
+      "level": 21,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "vial_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "emerald_glory",
+          "qty": 1
+        }
+      ],
+      "name": "Emerald Glory Vial (unf)"
+    },
+    {
+      "id": "recipe_emerald_glory_flask_unf",
+      "output": {
+        "itemId": "emerald_glory_flask_unf",
+        "qty": 1
+      },
+      "xp": 3,
+      "level": 24,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "flask_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "emerald_glory",
+          "qty": 2
+        }
+      ],
+      "name": "Emerald Glory Flask (unf)"
+    },
+    {
+      "id": "recipe_emerald_glory_bottle_unf",
+      "output": {
+        "itemId": "emerald_glory_bottle_unf",
+        "qty": 1
+      },
+      "xp": 4,
+      "level": 27,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bottle_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "emerald_glory",
+          "qty": 3
+        }
+      ],
+      "name": "Emerald Glory Bottle (unf)"
+    },
+    {
+      "id": "recipe_emerald_glory_decanter_unf",
+      "output": {
+        "itemId": "emerald_glory_decanter_unf",
+        "qty": 1
+      },
+      "xp": 5,
+      "level": 30,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "decanter_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "emerald_glory",
+          "qty": 4
+        }
+      ],
+      "name": "Emerald Glory Decanter (unf)"
+    },
+    {
+      "id": "recipe_thornfoot_vial_unf",
+      "output": {
+        "itemId": "thornfoot_vial_unf",
+        "qty": 1
+      },
+      "xp": 3,
+      "level": 31,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "vial_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "thornfoot",
+          "qty": 1
+        }
+      ],
+      "name": "Thornfoot Vial (unf)"
+    },
+    {
+      "id": "recipe_thornfoot_flask_unf",
+      "output": {
+        "itemId": "thornfoot_flask_unf",
+        "qty": 1
+      },
+      "xp": 4,
+      "level": 34,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "flask_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "thornfoot",
+          "qty": 2
+        }
+      ],
+      "name": "Thornfoot Flask (unf)"
+    },
+    {
+      "id": "recipe_thornfoot_bottle_unf",
+      "output": {
+        "itemId": "thornfoot_bottle_unf",
+        "qty": 1
+      },
+      "xp": 4,
+      "level": 37,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bottle_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "thornfoot",
+          "qty": 3
+        }
+      ],
+      "name": "Thornfoot Bottle (unf)"
+    },
+    {
+      "id": "recipe_thornfoot_decanter_unf",
+      "output": {
+        "itemId": "thornfoot_decanter_unf",
+        "qty": 1
+      },
+      "xp": 6,
+      "level": 40,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "decanter_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "thornfoot",
+          "qty": 4
+        }
+      ],
+      "name": "Thornfoot Decanter (unf)"
+    },
+    {
+      "id": "recipe_softeye_vial_unf",
+      "output": {
+        "itemId": "softeye_vial_unf",
+        "qty": 1
+      },
+      "xp": 3,
+      "level": 41,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "vial_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "softeye",
+          "qty": 1
+        }
+      ],
+      "name": "Softeye Vial (unf)"
+    },
+    {
+      "id": "recipe_softeye_flask_unf",
+      "output": {
+        "itemId": "softeye_flask_unf",
+        "qty": 1
+      },
+      "xp": 4,
+      "level": 44,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "flask_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "softeye",
+          "qty": 2
+        }
+      ],
+      "name": "Softeye Flask (unf)"
+    },
+    {
+      "id": "recipe_softeye_bottle_unf",
+      "output": {
+        "itemId": "softeye_bottle_unf",
+        "qty": 1
+      },
+      "xp": 5,
+      "level": 47,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bottle_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "softeye",
+          "qty": 3
+        }
+      ],
+      "name": "Softeye Bottle (unf)"
+    },
+    {
+      "id": "recipe_softeye_decanter_unf",
+      "output": {
+        "itemId": "softeye_decanter_unf",
+        "qty": 1
+      },
+      "xp": 6,
+      "level": 50,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "decanter_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "softeye",
+          "qty": 4
+        }
+      ],
+      "name": "Softeye Decanter (unf)"
+    },
+    {
+      "id": "recipe_yellow_comb_vial_unf",
+      "output": {
+        "itemId": "yellow_comb_vial_unf",
+        "qty": 1
+      },
+      "xp": 4,
+      "level": 51,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "vial_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "yellow_comb",
+          "qty": 1
+        }
+      ],
+      "name": "Yellow Comb Vial (unf)"
+    },
+    {
+      "id": "recipe_yellow_comb_flask_unf",
+      "output": {
+        "itemId": "yellow_comb_flask_unf",
+        "qty": 1
+      },
+      "xp": 5,
+      "level": 54,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "flask_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "yellow_comb",
+          "qty": 2
+        }
+      ],
+      "name": "Yellow Comb Flask (unf)"
+    },
+    {
+      "id": "recipe_yellow_comb_bottle_unf",
+      "output": {
+        "itemId": "yellow_comb_bottle_unf",
+        "qty": 1
+      },
+      "xp": 6,
+      "level": 57,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bottle_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "yellow_comb",
+          "qty": 3
+        }
+      ],
+      "name": "Yellow Comb Bottle (unf)"
+    },
+    {
+      "id": "recipe_yellow_comb_decanter_unf",
+      "output": {
+        "itemId": "yellow_comb_decanter_unf",
+        "qty": 1
+      },
+      "xp": 6,
+      "level": 60,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "decanter_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "yellow_comb",
+          "qty": 4
+        }
+      ],
+      "name": "Yellow Comb Decanter (unf)"
+    },
+    {
+      "id": "recipe_bloodmoss_vial_unf",
+      "output": {
+        "itemId": "bloodmoss_vial_unf",
+        "qty": 1
+      },
+      "xp": 7,
+      "level": 61,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "vial_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "bloodmoss",
+          "qty": 1
+        }
+      ],
+      "name": "Bloodmoss Vial (unf)"
+    },
+    {
+      "id": "recipe_bloodmoss_flask_unf",
+      "output": {
+        "itemId": "bloodmoss_flask_unf",
+        "qty": 1
+      },
+      "xp": 8,
+      "level": 64,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "flask_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "bloodmoss",
+          "qty": 2
+        }
+      ],
+      "name": "Bloodmoss Flask (unf)"
+    },
+    {
+      "id": "recipe_bloodmoss_bottle_unf",
+      "output": {
+        "itemId": "bloodmoss_bottle_unf",
+        "qty": 1
+      },
+      "xp": 9,
+      "level": 67,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bottle_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "bloodmoss",
+          "qty": 3
+        }
+      ],
+      "name": "Bloodmoss Bottle (unf)"
+    },
+    {
+      "id": "recipe_bloodmoss_decanter_unf",
+      "output": {
+        "itemId": "bloodmoss_decanter_unf",
+        "qty": 1
+      },
+      "xp": 10,
+      "level": 70,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "decanter_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "bloodmoss",
+          "qty": 4
+        }
+      ],
+      "name": "Bloodmoss Decanter (unf)"
+    },
+    {
+      "id": "recipe_starshade_vial_unf",
+      "output": {
+        "itemId": "starshade_vial_unf",
+        "qty": 1
+      },
+      "xp": 10,
+      "level": 71,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "vial_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "starshade",
+          "qty": 1
+        }
+      ],
+      "name": "Starshade Vial (unf)"
+    },
+    {
+      "id": "recipe_starshade_flask_unf",
+      "output": {
+        "itemId": "starshade_flask_unf",
+        "qty": 1
+      },
+      "xp": 12,
+      "level": 74,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "flask_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "starshade",
+          "qty": 2
+        }
+      ],
+      "name": "Starshade Flask (unf)"
+    },
+    {
+      "id": "recipe_starshade_bottle_unf",
+      "output": {
+        "itemId": "starshade_bottle_unf",
+        "qty": 1
+      },
+      "xp": 13,
+      "level": 77,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bottle_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "starshade",
+          "qty": 3
+        }
+      ],
+      "name": "Starshade Bottle (unf)"
+    },
+    {
+      "id": "recipe_starshade_decanter_unf",
+      "output": {
+        "itemId": "starshade_decanter_unf",
+        "qty": 1
+      },
+      "xp": 14,
+      "level": 80,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "decanter_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "starshade",
+          "qty": 4
+        }
+      ],
+      "name": "Starshade Decanter (unf)"
+    },
+    {
+      "id": "recipe_emberplume_vial_unf",
+      "output": {
+        "itemId": "emberplume_vial_unf",
+        "qty": 1
+      },
+      "xp": 14,
+      "level": 81,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "vial_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "emberplume",
+          "qty": 1
+        }
+      ],
+      "name": "Emberplume Vial (unf)"
+    },
+    {
+      "id": "recipe_emberplume_flask_unf",
+      "output": {
+        "itemId": "emberplume_flask_unf",
+        "qty": 1
+      },
+      "xp": 15,
+      "level": 84,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "flask_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "emberplume",
+          "qty": 2
+        }
+      ],
+      "name": "Emberplume Flask (unf)"
+    },
+    {
+      "id": "recipe_emberplume_bottle_unf",
+      "output": {
+        "itemId": "emberplume_bottle_unf",
+        "qty": 1
+      },
+      "xp": 16,
+      "level": 87,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bottle_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "emberplume",
+          "qty": 3
+        }
+      ],
+      "name": "Emberplume Bottle (unf)"
+    },
+    {
+      "id": "recipe_emberplume_decanter_unf",
+      "output": {
+        "itemId": "emberplume_decanter_unf",
+        "qty": 1
+      },
+      "xp": 17,
+      "level": 90,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "decanter_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "emberplume",
+          "qty": 4
+        }
+      ],
+      "name": "Emberplume Decanter (unf)"
+    },
+    {
+      "id": "recipe_witch_moss_vial_unf",
+      "output": {
+        "itemId": "witch_moss_vial_unf",
+        "qty": 1
+      },
+      "xp": 17,
+      "level": 91,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "vial_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "witch_moss",
+          "qty": 1
+        }
+      ],
+      "name": "Witch Moss Vial (unf)"
+    },
+    {
+      "id": "recipe_witch_moss_flask_unf",
+      "output": {
+        "itemId": "witch_moss_flask_unf",
+        "qty": 1
+      },
+      "xp": 18,
+      "level": 94,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "flask_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "witch_moss",
+          "qty": 2
+        }
+      ],
+      "name": "Witch Moss Flask (unf)"
+    },
+    {
+      "id": "recipe_witch_moss_bottle_unf",
+      "output": {
+        "itemId": "witch_moss_bottle_unf",
+        "qty": 1
+      },
+      "xp": 19,
+      "level": 97,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bottle_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "witch_moss",
+          "qty": 3
+        }
+      ],
+      "name": "Witch Moss Bottle (unf)"
+    },
+    {
+      "id": "recipe_witch_moss_decanter_unf",
+      "output": {
+        "itemId": "witch_moss_decanter_unf",
+        "qty": 1
+      },
+      "xp": 20,
+      "level": 100,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "decanter_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "witch_moss",
+          "qty": 4
+        }
+      ],
+      "name": "Witch Moss Decanter (unf)"
+    },
+    {
+      "id": "recipe_hoarfrost_mint_vial_unf",
+      "output": {
+        "itemId": "hoarfrost_mint_vial_unf",
+        "qty": 1
+      },
+      "xp": 22,
+      "level": 105,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "vial_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "hoarfrost_mint",
+          "qty": 1
+        }
+      ],
+      "name": "Hoarfrost Mint Vial (unf)"
+    },
+    {
+      "id": "recipe_hoarfrost_mint_flask_unf",
+      "output": {
+        "itemId": "hoarfrost_mint_flask_unf",
+        "qty": 1
+      },
+      "xp": 26,
+      "level": 115,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "flask_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "hoarfrost_mint",
+          "qty": 2
+        }
+      ],
+      "name": "Hoarfrost Mint Flask (unf)"
+    },
+    {
+      "id": "recipe_hoarfrost_mint_bottle_unf",
+      "output": {
+        "itemId": "hoarfrost_mint_bottle_unf",
+        "qty": 1
+      },
+      "xp": 30,
+      "level": 125,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bottle_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "hoarfrost_mint",
+          "qty": 3
+        }
+      ],
+      "name": "Hoarfrost Mint Bottle (unf)"
+    },
+    {
+      "id": "recipe_hoarfrost_mint_decanter_unf",
+      "output": {
+        "itemId": "hoarfrost_mint_decanter_unf",
+        "qty": 1
+      },
+      "xp": 34,
+      "level": 135,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "decanter_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "hoarfrost_mint",
+          "qty": 4
+        }
+      ],
+      "name": "Hoarfrost Mint Decanter (unf)"
+    },
+    {
+      "id": "recipe_coldsnap_vial_unf",
+      "output": {
+        "itemId": "coldsnap_vial_unf",
+        "qty": 1
+      },
+      "xp": 40,
+      "level": 145,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "vial_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "coldsnap",
+          "qty": 1
+        }
+      ],
+      "name": "Coldsnap Vial (unf)"
+    },
+    {
+      "id": "recipe_coldsnap_flask_unf",
+      "output": {
+        "itemId": "coldsnap_flask_unf",
+        "qty": 1
+      },
+      "xp": 44,
+      "level": 155,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "flask_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "coldsnap",
+          "qty": 2
+        }
+      ],
+      "name": "Coldsnap Flask (unf)"
+    },
+    {
+      "id": "recipe_coldsnap_bottle_unf",
+      "output": {
+        "itemId": "coldsnap_bottle_unf",
+        "qty": 1
+      },
+      "xp": 48,
+      "level": 165,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bottle_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "coldsnap",
+          "qty": 3
+        }
+      ],
+      "name": "Coldsnap Bottle (unf)"
+    },
+    {
+      "id": "recipe_coldsnap_decanter_unf",
+      "output": {
+        "itemId": "coldsnap_decanter_unf",
+        "qty": 1
+      },
+      "xp": 52,
+      "level": 175,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "decanter_of_water",
+          "qty": 1
+        },
+        {
+          "itemId": "coldsnap",
+          "qty": 4
+        }
+      ],
+      "name": "Coldsnap Decanter (unf)"
+    },
+    {
+      "id": "recipe_timber_potion",
+      "output": {
+        "itemId": "timber_potion",
+        "qty": 1
+      },
+      "xp": 8,
+      "level": 1,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "meadow_cress_vial_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "sticks",
+          "qty": 2
+        }
+      ],
+      "name": "Timber Potion"
+    },
+    {
+      "id": "recipe_excavation_potion",
+      "output": {
+        "itemId": "excavation_potion",
+        "qty": 1
+      },
+      "xp": 12,
+      "level": 4,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "meadow_cress_flask_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "stones",
+          "qty": 2
+        }
+      ],
+      "name": "Excavation Potion"
+    },
+    {
+      "id": "recipe_angling_potion",
+      "output": {
+        "itemId": "angling_potion",
+        "qty": 1
+      },
+      "xp": 15,
+      "level": 7,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "meadow_cress_bottle_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "worm",
+          "qty": 2
+        }
+      ],
+      "name": "Angling Potion"
+    },
+    {
+      "id": "recipe_forge_potion",
+      "output": {
+        "itemId": "forge_potion",
+        "qty": 1
+      },
+      "xp": 18,
+      "level": 10,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "meadow_cress_decanter_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "scarlet_sporecap",
+          "qty": 2
+        }
+      ],
+      "name": "Forge Potion"
+    },
+    {
+      "id": "recipe_blaze_potion",
+      "output": {
+        "itemId": "blaze_potion",
+        "qty": 1
+      },
+      "xp": 23,
+      "level": 11,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "sunsnap_vial_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "ashes",
+          "qty": 2
+        }
+      ],
+      "name": "Blaze Potion"
+    },
+    {
+      "id": "recipe_chefs_potion",
+      "output": {
+        "itemId": "chefs_potion",
+        "qty": 1
+      },
+      "xp": 26,
+      "level": 14,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "sunsnap_flask_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "egg",
+          "qty": 2
+        }
+      ],
+      "name": "Chefs Potion"
+    },
+    {
+      "id": "recipe_artisan_potion",
+      "output": {
+        "itemId": "artisan_potion",
+        "qty": 1
+      },
+      "xp": 29,
+      "level": 17,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "sunsnap_bottle_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "papyrus_fibers",
+          "qty": 2
+        }
+      ],
+      "name": "Artisan Potion"
+    },
+    {
+      "id": "recipe_vanquisher_potion",
+      "output": {
+        "itemId": "vanquisher_potion",
+        "qty": 1
+      },
+      "xp": 32,
+      "level": 20,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "sunsnap_decanter_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "azure_starshroom",
+          "qty": 2
+        }
+      ],
+      "name": "Vanquisher Potion"
+    },
+    {
+      "id": "recipe_fletcher_potion",
+      "output": {
+        "itemId": "fletcher_potion",
+        "qty": 1
+      },
+      "xp": 34,
+      "level": 21,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "emerald_glory_vial_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "orange_bloobberries",
+          "qty": 2
+        }
+      ],
+      "name": "Fletcher Potion"
+    },
+    {
+      "id": "recipe_saturation_potion",
+      "output": {
+        "itemId": "saturation_potion",
+        "qty": 1
+      },
+      "xp": 38,
+      "level": 24,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "emerald_glory_flask_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "imbued_glory",
+          "qty": 2
+        }
+      ],
+      "name": "Saturation Potion"
+    },
+    {
+      "id": "recipe_precision_potion",
+      "output": {
+        "itemId": "precision_potion",
+        "qty": 1
+      },
+      "xp": 43,
+      "level": 27,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "emerald_glory_bottle_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "undead_eye",
+          "qty": 2
+        }
+      ],
+      "name": "Precision Potion"
+    },
+    {
+      "id": "recipe_vigor_potion",
+      "output": {
+        "itemId": "vigor_potion",
+        "qty": 1
+      },
+      "xp": 47,
+      "level": 30,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "emerald_glory_decanter_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "golden_sunfungus",
+          "qty": 2
+        }
+      ],
+      "name": "Vigor Potion"
+    },
+    {
+      "id": "recipe_rogue_potion",
+      "output": {
+        "itemId": "rogue_potion",
+        "qty": 1
+      },
+      "xp": 51,
+      "level": 31,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "thornfoot_vial_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "gold_ore",
+          "qty": 1
+        }
+      ],
+      "name": "Rogue Potion"
+    },
+    {
+      "id": "recipe_huntsmans_potion",
+      "output": {
+        "itemId": "huntsmans_potion",
+        "qty": 1
+      },
+      "xp": 55,
+      "level": 34,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "thornfoot_flask_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "yellow_bloobberries",
+          "qty": 2
+        }
+      ],
+      "name": "Huntsmans Potion"
+    },
+    {
+      "id": "recipe_acuity_potion",
+      "output": {
+        "itemId": "acuity_potion",
+        "qty": 1
+      },
+      "xp": 59,
+      "level": 37,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "thornfoot_bottle_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "undead_eye",
+          "qty": 2
+        }
+      ],
+      "name": "Acuity Potion"
+    },
+    {
+      "id": "recipe_ranger_potion",
+      "output": {
+        "itemId": "ranger_potion",
+        "qty": 1
+      },
+      "xp": 63,
+      "level": 40,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "thornfoot_decanter_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "twilight_orchidshroom",
+          "qty": 2
+        }
+      ],
+      "name": "Ranger Potion"
+    },
+    {
+      "id": "recipe_gatherer_potion",
+      "output": {
+        "itemId": "gatherer_potion",
+        "qty": 1
+      },
+      "xp": 63,
+      "level": 41,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "softeye_vial_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "white_bloobberries",
+          "qty": 2
+        }
+      ],
+      "name": "Gatherer Potion"
+    },
+    {
+      "id": "recipe_botanist_potion",
+      "output": {
+        "itemId": "botanist_potion",
+        "qty": 1
+      },
+      "xp": 67,
+      "level": 44,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "softeye_flask_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "thornfoot_vial_unf",
+          "qty": 1
+        }
+      ],
+      "name": "Botanist Potion"
+    },
+    {
+      "id": "recipe_seer_potion",
+      "output": {
+        "itemId": "seer_potion",
+        "qty": 1
+      },
+      "xp": 71,
+      "level": 47,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "softeye_bottle_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "undead_eye",
+          "qty": 2
+        }
+      ],
+      "name": "Seer Potion"
+    },
+    {
+      "id": "recipe_spellbinding_potion",
+      "output": {
+        "itemId": "spellbinding_potion",
+        "qty": 1
+      },
+      "xp": 76,
+      "level": 50,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "softeye_decanter_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "golden_chestnutcap",
+          "qty": 2
+        }
+      ],
+      "name": "Spellbinding Potion"
+    },
+    {
+      "id": "recipe_charge_potion",
+      "output": {
+        "itemId": "charge_potion",
+        "qty": 1
+      },
+      "xp": 80,
+      "level": 51,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "yellow_comb_vial_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "crushed_gem",
+          "qty": 2
+        }
+      ],
+      "name": "Charge Potion"
+    },
+    {
+      "id": "recipe_faith_potion",
+      "output": {
+        "itemId": "faith_potion",
+        "qty": 1
+      },
+      "xp": 86,
+      "level": 54,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "yellow_comb_flask_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "spectral_dust",
+          "qty": 2
+        }
+      ],
+      "name": "Faith Potion"
+    },
+    {
+      "id": "recipe_swiftness_potion",
+      "output": {
+        "itemId": "swiftness_potion",
+        "qty": 1
+      },
+      "xp": 91,
+      "level": 57,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "yellow_comb_bottle_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "feathers",
+          "qty": 6
+        }
+      ],
+      "name": "Swiftness Potion"
+    },
+    {
+      "id": "recipe_fortitude_potion",
+      "output": {
+        "itemId": "fortitude_potion",
+        "qty": 1
+      },
+      "xp": 99,
+      "level": 60,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "yellow_comb_decanter_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "amethyst_glowstalk",
+          "qty": 2
+        }
+      ],
+      "name": "Fortitude Potion"
+    },
+    {
+      "id": "recipe_firemakers_potion",
+      "output": {
+        "itemId": "firemakers_potion",
+        "qty": 1
+      },
+      "xp": 107,
+      "level": 61,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bloodmoss_vial_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "blaze_potion",
+          "qty": 1
+        }
+      ],
+      "name": "Firemakers Potion"
+    },
+    {
+      "id": "recipe_beastmasters_potion",
+      "output": {
+        "itemId": "beastmasters_potion",
+        "qty": 1
+      },
+      "xp": 115,
+      "level": 64,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bloodmoss_flask_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "vanquisher_potion",
+          "qty": 1
+        }
+      ],
+      "name": "Beastmasters Potion"
+    },
+    {
+      "id": "recipe_flourishing_potion",
+      "output": {
+        "itemId": "flourishing_potion",
+        "qty": 1
+      },
+      "xp": 123,
+      "level": 67,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bloodmoss_bottle_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "botanist_potion",
+          "qty": 1
+        }
+      ],
+      "name": "Flourishing Potion"
+    },
+    {
+      "id": "recipe_imbuers_potion",
+      "output": {
+        "itemId": "imbuers_potion",
+        "qty": 1
+      },
+      "xp": 132,
+      "level": 70,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "bloodmoss_decanter_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "charge_potion",
+          "qty": 1
+        }
+      ],
+      "name": "Imbuers Potion"
+    },
+    {
+      "id": "recipe_sanctified_grace_potion",
+      "output": {
+        "itemId": "sanctified_grace_potion",
+        "qty": 1
+      },
+      "xp": 140,
+      "level": 71,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "starshade_vial_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "faith_potion",
+          "qty": 1
+        }
+      ],
+      "name": "Sanctified Grace Potion"
+    },
+    {
+      "id": "recipe_savage_power_potion",
+      "output": {
+        "itemId": "savage_power_potion",
+        "qty": 1
+      },
+      "xp": 148,
+      "level": 74,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "starshade_flask_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "redmire_fungus",
+          "qty": 4
+        }
+      ],
+      "name": "Savage Power Potion"
+    },
+    {
+      "id": "recipe_marksmans_might_potion",
+      "output": {
+        "itemId": "marksmans_might_potion",
+        "qty": 1
+      },
+      "xp": 156,
+      "level": 77,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "starshade_bottle_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "leafshade_shroom",
+          "qty": 4
+        }
+      ],
+      "name": "Marksmans Might Potion"
+    },
+    {
+      "id": "recipe_wizards_wisdom_potion",
+      "output": {
+        "itemId": "wizards_wisdom_potion",
+        "qty": 1
+      },
+      "xp": 165,
+      "level": 80,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "starshade_decanter_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "grey_bloobberries",
+          "qty": 4
+        }
+      ],
+      "name": "Wizards Wisdom Potion"
+    },
+    {
+      "id": "recipe_super_firemakers_potion",
+      "output": {
+        "itemId": "super_firemakers_potion",
+        "qty": 1
+      },
+      "xp": 168,
+      "level": 81,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "emberplume_vial_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "firemakers_potion",
+          "qty": 1
+        }
+      ],
+      "name": "Super Firemakers Potion"
+    },
+    {
+      "id": "recipe_super_swiftness_potion",
+      "output": {
+        "itemId": "super_swiftness_potion",
+        "qty": 1
+      },
+      "xp": 173,
+      "level": 84,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "emberplume_flask_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "bluelume_spore",
+          "qty": 4
+        }
+      ],
+      "name": "Super Swiftness Potion"
+    },
+    {
+      "id": "recipe_super_botanist_potion",
+      "output": {
+        "itemId": "super_botanist_potion",
+        "qty": 1
+      },
+      "xp": 181,
+      "level": 87,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "emberplume_bottle_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "flourishing_potion",
+          "qty": 1
+        }
+      ],
+      "name": "Super Botanist Potion"
+    },
+    {
+      "id": "recipe_super_beastmasters_potion",
+      "output": {
+        "itemId": "super_beastmasters_potion",
+        "qty": 1
+      },
+      "xp": 198,
+      "level": 90,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "emberplume_decanter_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "beastmasters_potion",
+          "qty": 1
+        }
+      ],
+      "name": "Super Beastmasters Potion"
+    },
+    {
+      "id": "recipe_super_forge_potion",
+      "output": {
+        "itemId": "super_forge_potion",
+        "qty": 1
+      },
+      "xp": 209,
+      "level": 91,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "witch_moss_vial_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "forge_potion",
+          "qty": 1
+        }
+      ],
+      "name": "Super Forge Potion"
+    },
+    {
+      "id": "recipe_super_imbuers_potion",
+      "output": {
+        "itemId": "super_imbuers_potion",
+        "qty": 1
+      },
+      "xp": 224,
+      "level": 94,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "witch_moss_flask_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "void_spore",
+          "qty": 4
+        }
+      ],
+      "name": "Super Imbuers Potion"
+    },
+    {
+      "id": "recipe_super_sanctified_grace_potion",
+      "output": {
+        "itemId": "super_sanctified_grace_potion",
+        "qty": 1
+      },
+      "xp": 238,
+      "level": 97,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "witch_moss_bottle_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "sanctified_grace_potion",
+          "qty": 1
+        }
+      ],
+      "name": "Super Sanctified Grace Potion"
+    },
+    {
+      "id": "recipe_super_fortitude_potion",
+      "output": {
+        "itemId": "super_fortitude_potion",
+        "qty": 1
+      },
+      "xp": 252,
+      "level": 100,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "witch_moss_decanter_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "void_spore",
+          "qty": 4
+        }
+      ],
+      "name": "Super Fortitude Potion"
+    },
+    {
+      "id": "recipe_lumberjacks_potion",
+      "output": {
+        "itemId": "lumberjacks_potion",
+        "qty": 1
+      },
+      "xp": 292,
+      "level": 110,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "hoarfrost_mint_vial_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "rime_salt",
+          "qty": 1
+        }
+      ],
+      "name": "Lumberjacks Potion"
+    },
+    {
+      "id": "recipe_oreheart_potion",
+      "output": {
+        "itemId": "oreheart_potion",
+        "qty": 1
+      },
+      "xp": 322,
+      "level": 120,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "hoarfrost_mint_flask_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "rime_salt",
+          "qty": 3
+        }
+      ],
+      "name": "Oreheart Potion"
+    },
+    {
+      "id": "recipe_tidecaller_potion",
+      "output": {
+        "itemId": "tidecaller_potion",
+        "qty": 1
+      },
+      "xp": 342,
+      "level": 130,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "hoarfrost_mint_bottle_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "frost_ear",
+          "qty": 1
+        }
+      ],
+      "name": "Tidecaller Potion"
+    },
+    {
+      "id": "recipe_mossfoot_potion",
+      "output": {
+        "itemId": "mossfoot_potion",
+        "qty": 1
+      },
+      "xp": 362,
+      "level": 140,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "hoarfrost_mint_decanter_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "frost_ear",
+          "qty": 2
+        }
+      ],
+      "name": "Mossfoot Potion"
+    },
+    {
+      "id": "recipe_vaning_potion",
+      "output": {
+        "itemId": "vaning_potion",
+        "qty": 1
+      },
+      "xp": 382,
+      "level": 150,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "coldsnap_vial_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "rime_salt",
+          "qty": 1
+        }
+      ],
+      "name": "Vaning Potion"
+    },
+    {
+      "id": "recipe_grilling_potion",
+      "output": {
+        "itemId": "grilling_potion",
+        "qty": 1
+      },
+      "xp": 402,
+      "level": 160,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "coldsnap_flask_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "rime_salt",
+          "qty": 3
+        }
+      ],
+      "name": "Grilling Potion"
+    },
+    {
+      "id": "recipe_infusion_potion",
+      "output": {
+        "itemId": "infusion_potion",
+        "qty": 1
+      },
+      "xp": 422,
+      "level": 170,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "coldsnap_bottle_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "winter_oyster",
+          "qty": 1
+        }
+      ],
+      "name": "Infusion Potion"
+    },
+    {
+      "id": "recipe_quickness_potion",
+      "output": {
+        "itemId": "quickness_potion",
+        "qty": 1
+      },
+      "xp": 442,
+      "level": 180,
+      "skill": "herbology",
+      "ingredients": [
+        {
+          "itemId": "coldsnap_decanter_unf",
+          "qty": 1
+        },
+        {
+          "itemId": "winter_oyster",
+          "qty": 3
+        }
+      ],
+      "name": "Quickness Potion"
+    }
+  ]
+}

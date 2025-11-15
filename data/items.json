@@ -1,0 +1,709 @@
+{
+  "items": [
+    {
+      "id": "acuity_potion",
+      "name": "Acuity Potion",
+      "type": "potion"
+    },
+    {
+      "id": "amethyst_glowstalk",
+      "name": "Amethyst Glowstalk",
+      "type": "material"
+    },
+    {
+      "id": "angling_potion",
+      "name": "Angling Potion",
+      "type": "potion"
+    },
+    {
+      "id": "artisan_potion",
+      "name": "Artisan Potion",
+      "type": "potion"
+    },
+    {
+      "id": "ashes",
+      "name": "Ashes",
+      "type": "material"
+    },
+    {
+      "id": "azure_starshroom",
+      "name": "Azure Starshroom",
+      "type": "material"
+    },
+    {
+      "id": "beastmasters_potion",
+      "name": "Beastmaster's Potion",
+      "type": "potion"
+    },
+    {
+      "id": "blaze_potion",
+      "name": "Blaze Potion",
+      "type": "potion"
+    },
+    {
+      "id": "bloodmoss",
+      "name": "Bloodmoss",
+      "type": "herb"
+    },
+    {
+      "id": "bloodmoss_bottle_unf",
+      "name": "Bloodmoss Bottle (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "bloodmoss_decanter_unf",
+      "name": "Bloodmoss Decanter (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "bloodmoss_flask_unf",
+      "name": "Bloodmoss Flask (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "bloodmoss_vial_unf",
+      "name": "Bloodmoss Vial (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "bluelume_spore",
+      "name": "Bluelume Spore",
+      "type": "material"
+    },
+    {
+      "id": "botanist_potion",
+      "name": "Botanist Potion",
+      "type": "potion"
+    },
+    {
+      "id": "bottle_of_water",
+      "name": "Bottle Of Water",
+      "type": "material"
+    },
+    {
+      "id": "charge_potion",
+      "name": "Charge Potion",
+      "type": "potion"
+    },
+    {
+      "id": "chefs_potion",
+      "name": "Chef's Potion",
+      "type": "potion"
+    },
+    {
+      "id": "coldsnap",
+      "name": "Coldsnap",
+      "type": "herb"
+    },
+    {
+      "id": "coldsnap_bottle_unf",
+      "name": "Coldsnap Bottle (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "coldsnap_decanter_unf",
+      "name": "Coldsnap Decanter (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "coldsnap_flask_unf",
+      "name": "Coldsnap Flask (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "coldsnap_vial_unf",
+      "name": "Coldsnap Vial (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "crushed_gem",
+      "name": "Crushed Gem",
+      "type": "material"
+    },
+    {
+      "id": "decanter_of_water",
+      "name": "Decanter Of Water",
+      "type": "material"
+    },
+    {
+      "id": "egg",
+      "name": "Egg",
+      "type": "material"
+    },
+    {
+      "id": "emberplume",
+      "name": "Emberplume",
+      "type": "herb"
+    },
+    {
+      "id": "emberplume_bottle_unf",
+      "name": "Emberplume Bottle (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "emberplume_decanter_unf",
+      "name": "Emberplume Decanter (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "emberplume_flask_unf",
+      "name": "Emberplume Flask (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "emberplume_vial_unf",
+      "name": "Emberplume Vial (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "emerald_glory",
+      "name": "Emerald Glory",
+      "type": "herb"
+    },
+    {
+      "id": "emerald_glory_bottle_unf",
+      "name": "Emerald Glory Bottle (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "emerald_glory_decanter_unf",
+      "name": "Emerald Glory Decanter (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "emerald_glory_flask_unf",
+      "name": "Emerald Glory Flask (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "emerald_glory_vial_unf",
+      "name": "Emerald Glory Vial (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "excavation_potion",
+      "name": "Excavation Potion",
+      "type": "potion"
+    },
+    {
+      "id": "faith_potion",
+      "name": "Faith Potion",
+      "type": "potion"
+    },
+    {
+      "id": "feathers",
+      "name": "Feathers",
+      "type": "material"
+    },
+    {
+      "id": "firemakers_potion",
+      "name": "Firemaker's Potion",
+      "type": "potion"
+    },
+    {
+      "id": "flask_of_water",
+      "name": "Flask Of Water",
+      "type": "material"
+    },
+    {
+      "id": "fletcher_potion",
+      "name": "Fletcher Potion",
+      "type": "potion"
+    },
+    {
+      "id": "flourishing_potion",
+      "name": "Flourishing Potion",
+      "type": "potion"
+    },
+    {
+      "id": "forge_potion",
+      "name": "Forge Potion",
+      "type": "potion"
+    },
+    {
+      "id": "fortitude_potion",
+      "name": "Fortitude Potion",
+      "type": "potion"
+    },
+    {
+      "id": "frost_ear",
+      "name": "Frost Ear",
+      "type": "material"
+    },
+    {
+      "id": "gatherer_potion",
+      "name": "Gatherer Potion",
+      "type": "potion"
+    },
+    {
+      "id": "gold_ore",
+      "name": "Gold Ore",
+      "type": "material"
+    },
+    {
+      "id": "golden_chestnutcap",
+      "name": "Golden Chestnutcap",
+      "type": "material"
+    },
+    {
+      "id": "golden_sunfungus",
+      "name": "Golden Sunfungus",
+      "type": "material"
+    },
+    {
+      "id": "grey_bloobberries",
+      "name": "Grey Bloobberries",
+      "type": "material"
+    },
+    {
+      "id": "grilling_potion",
+      "name": "Grilling Potion",
+      "type": "potion"
+    },
+    {
+      "id": "hoarfrost_mint",
+      "name": "Hoarfrost Mint",
+      "type": "herb"
+    },
+    {
+      "id": "hoarfrost_mint_bottle_unf",
+      "name": "Hoarfrost Bottle (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "hoarfrost_mint_decanter_unf",
+      "name": "Hoarfrost Decanter (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "hoarfrost_mint_flask_unf",
+      "name": "Hoarfrost Flask (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "hoarfrost_mint_vial_unf",
+      "name": "Hoarfrost Vial (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "huntsmans_potion",
+      "name": "Huntsman's Potion",
+      "type": "potion"
+    },
+    {
+      "id": "imbued_glory",
+      "name": "Imbued Glory",
+      "type": "material"
+    },
+    {
+      "id": "imbuers_potion",
+      "name": "Imbuer's Potion",
+      "type": "potion"
+    },
+    {
+      "id": "infusion_potion",
+      "name": "Infusion Potion",
+      "type": "potion"
+    },
+    {
+      "id": "leafshade_shroom",
+      "name": "Leafshade Shroom",
+      "type": "material"
+    },
+    {
+      "id": "lumberjacks_potion",
+      "name": "Lumberjack's Potion",
+      "type": "potion"
+    },
+    {
+      "id": "marksmans_might_potion",
+      "name": "Marksman's Might Potion",
+      "type": "potion"
+    },
+    {
+      "id": "meadow_cress",
+      "name": "Meadow Cress",
+      "type": "herb"
+    },
+    {
+      "id": "meadow_cress_bottle_unf",
+      "name": "Meadow Cress Bottle (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "meadow_cress_decanter_unf",
+      "name": "Meadow Cress Decanter (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "meadow_cress_flask_unf",
+      "name": "Meadow Cress Flask (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "meadow_cress_vial_unf",
+      "name": "Meadow Cress Vial (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "mossfoot_potion",
+      "name": "Mossfoot Potion",
+      "type": "potion"
+    },
+    {
+      "id": "orange_bloobberries",
+      "name": "Orange Bloobberries",
+      "type": "material"
+    },
+    {
+      "id": "oreheart_potion",
+      "name": "Oreheart Potion",
+      "type": "potion"
+    },
+    {
+      "id": "papyrus_fibers",
+      "name": "Papyrus Fibers",
+      "type": "material"
+    },
+    {
+      "id": "precision_potion",
+      "name": "Precision Potion",
+      "type": "potion"
+    },
+    {
+      "id": "quickness_potion",
+      "name": "Quickness Potion",
+      "type": "potion"
+    },
+    {
+      "id": "ranger_potion",
+      "name": "Ranger Potion",
+      "type": "potion"
+    },
+    {
+      "id": "redmire_fungus",
+      "name": "Redmire Fungus",
+      "type": "material"
+    },
+    {
+      "id": "rime_salt",
+      "name": "Rime Salt",
+      "type": "material"
+    },
+    {
+      "id": "rogue_potion",
+      "name": "Rogue Potion",
+      "type": "potion"
+    },
+    {
+      "id": "sanctified_grace_potion",
+      "name": "Sanctified Grace Potion",
+      "type": "potion"
+    },
+    {
+      "id": "saturation_potion",
+      "name": "Saturation Potion",
+      "type": "potion"
+    },
+    {
+      "id": "savage_power_potion",
+      "name": "Savage Power Potion",
+      "type": "potion"
+    },
+    {
+      "id": "scarlet_sporecap",
+      "name": "Scarlet Sporecap",
+      "type": "material"
+    },
+    {
+      "id": "seer_potion",
+      "name": "Seer Potion",
+      "type": "potion"
+    },
+    {
+      "id": "softeye",
+      "name": "Softeye",
+      "type": "herb"
+    },
+    {
+      "id": "softeye_bottle_unf",
+      "name": "Softeye Bottle (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "softeye_decanter_unf",
+      "name": "Softeye Decanter (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "softeye_flask_unf",
+      "name": "Softeye Flask (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "softeye_vial_unf",
+      "name": "Softeye Vial (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "spectral_dust",
+      "name": "Spectral Dust",
+      "type": "material"
+    },
+    {
+      "id": "spellbinding_potion",
+      "name": "Spellbinding Potion",
+      "type": "potion"
+    },
+    {
+      "id": "starshade",
+      "name": "Starshade",
+      "type": "herb"
+    },
+    {
+      "id": "starshade_bottle_unf",
+      "name": "Starshade Bottle (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "starshade_decanter_unf",
+      "name": "Starshade Decanter (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "starshade_flask_unf",
+      "name": "Starshade Flask (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "starshade_vial_unf",
+      "name": "Starshade Vial (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "sticks",
+      "name": "Sticks",
+      "type": "material"
+    },
+    {
+      "id": "stones",
+      "name": "Stones",
+      "type": "material"
+    },
+    {
+      "id": "sunsnap",
+      "name": "Sunsnap",
+      "type": "herb"
+    },
+    {
+      "id": "sunsnap_bottle_unf",
+      "name": "Sunsnap Bottle (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "sunsnap_decanter_unf",
+      "name": "Sunsnap Decanter (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "sunsnap_flask_unf",
+      "name": "Sunsnap Flask (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "sunsnap_vial_unf",
+      "name": "Sunsnap Vial (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "super_beastmasters_potion",
+      "name": "Super Beastmaster's Potion",
+      "type": "potion"
+    },
+    {
+      "id": "super_botanist_potion",
+      "name": "Super Botanist Potion",
+      "type": "potion"
+    },
+    {
+      "id": "super_firemakers_potion",
+      "name": "Super Firemaker's Potion",
+      "type": "potion"
+    },
+    {
+      "id": "super_forge_potion",
+      "name": "Super Forge Potion",
+      "type": "potion"
+    },
+    {
+      "id": "super_fortitude_potion",
+      "name": "Super Fortitude Potion",
+      "type": "potion"
+    },
+    {
+      "id": "super_imbuers_potion",
+      "name": "Super Imbuer's Potion",
+      "type": "potion"
+    },
+    {
+      "id": "super_sanctified_grace_potion",
+      "name": "Super Sanctified Grace Potion",
+      "type": "potion"
+    },
+    {
+      "id": "super_swiftness_potion",
+      "name": "Super Swiftness Potion",
+      "type": "potion"
+    },
+    {
+      "id": "swiftness_potion",
+      "name": "Swiftness Potion",
+      "type": "potion"
+    },
+    {
+      "id": "thornfoot",
+      "name": "Thornfoot",
+      "type": "herb"
+    },
+    {
+      "id": "thornfoot_bottle_unf",
+      "name": "Thornfoot Bottle (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "thornfoot_decanter_unf",
+      "name": "Thornfoot Decanter (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "thornfoot_flask_unf",
+      "name": "Thornfoot Flask (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "thornfoot_vial_unf",
+      "name": "Thornfoot Vial (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "tidecaller_potion",
+      "name": "Tidecaller Potion",
+      "type": "potion"
+    },
+    {
+      "id": "timber_potion",
+      "name": "Timber Potion",
+      "type": "potion"
+    },
+    {
+      "id": "twilight_orchidshroom",
+      "name": "Twilight Orchidshroom",
+      "type": "material"
+    },
+    {
+      "id": "undead_eye",
+      "name": "Undead Eye",
+      "type": "material"
+    },
+    {
+      "id": "vaning_potion",
+      "name": "Vaning Potion",
+      "type": "potion"
+    },
+    {
+      "id": "vanquisher_potion",
+      "name": "Vanquisher Potion",
+      "type": "potion"
+    },
+    {
+      "id": "vial_of_water",
+      "name": "Vial Of Water",
+      "type": "material"
+    },
+    {
+      "id": "vigor_potion",
+      "name": "Vigor Potion",
+      "type": "potion"
+    },
+    {
+      "id": "void_spore",
+      "name": "Void Spore",
+      "type": "material"
+    },
+    {
+      "id": "white_bloobberries",
+      "name": "White Bloobberries",
+      "type": "material"
+    },
+    {
+      "id": "winter_oyster",
+      "name": "Winter Oyster",
+      "type": "material"
+    },
+    {
+      "id": "witch_moss",
+      "name": "Witch Moss",
+      "type": "herb"
+    },
+    {
+      "id": "witch_moss_bottle_unf",
+      "name": "Witch Moss Bottle (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "witch_moss_decanter_unf",
+      "name": "Witch Moss Decanter (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "witch_moss_flask_unf",
+      "name": "Witch Moss Flask (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "witch_moss_vial_unf",
+      "name": "Witch Moss Vial (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "wizards_wisdom_potion",
+      "name": "Wizard's Wisdom Potion",
+      "type": "potion"
+    },
+    {
+      "id": "worm",
+      "name": "Worm",
+      "type": "material"
+    },
+    {
+      "id": "yellow_bloobberries",
+      "name": "Yellow Bloobberries",
+      "type": "material"
+    },
+    {
+      "id": "yellow_comb",
+      "name": "Yellow Comb",
+      "type": "herb"
+    },
+    {
+      "id": "yellow_comb_bottle_unf",
+      "name": "Yellow Comb Bottle (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "yellow_comb_decanter_unf",
+      "name": "Yellow Comb Decanter (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "yellow_comb_flask_unf",
+      "name": "Yellow Comb Flask (unf)",
+      "type": "unf"
+    },
+    {
+      "id": "yellow_comb_vial_unf",
+      "name": "Yellow Comb Vial (unf)",
+      "type": "unf"
+    }
+  ]
+}
